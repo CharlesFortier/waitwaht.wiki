@@ -1,0 +1,1 @@
+Third and probably last page of the wiki to show claudine the not sidebar but pages
